@@ -13,12 +13,4 @@
 
 ## Iteratief werken test
 
-## Dag 1 
-
-## Dag 2 
-
-## Dag 3
-
-## Dag 4 
-
-## Dag 5 
+### Fases op iteratieve werkwijze
