@@ -7,3 +7,6 @@
 ## TeamCanvas
 
 [Team Canvas Bord](https://miro.com/app/board/uXjVNlArbXk=/)
+
+## Sitemap Red Pers 🗺️ 
+[RED PERS sitemap](https://octopus.do/uc7m3rwu7ws)
