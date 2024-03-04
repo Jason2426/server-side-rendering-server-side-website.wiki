@@ -11,3 +11,5 @@ betere versie van de website graag iets wat niet op elementor draait, functional
 https://redpers.nl/2024/01/15/extinction-rebellion-a10/
 
 ## TeamCanvas
+
+[Team Canvas Bord](https://miro.com/app/board/uXjVNlArbXk=/)
