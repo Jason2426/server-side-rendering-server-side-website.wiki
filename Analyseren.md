@@ -1,5 +1,3 @@
-## Analyseren
-
 > Design Challenge : We willen graag dat de website goed te gebruiken is door alle gebruikers. De website werkt nog niet volledig responsive en is ook nog niet getest op toegankelijkheid. Daarnaast moeten er nog een aantal componenten en pagina's afgemaakt worden en er zijn wensen voor nieuwe features, zoals bijvoorbeeld een podcast player en een aantrekkelijkere weergave van foto reportages.
 
 ## Briefing
