@@ -1,4 +1,4 @@
-> Welkom bij deze testpagina, hier laat ik in chronologische wijze zien welke stappen van de DLC ik heb doorlopen.
+> Welkom bij deze testpagina, hier laat ik in chronologische wijze zien welke stappen van de DLC ik heb doorlopen in week 1.
 
 # Analyseer fase 1 🌀 
 
