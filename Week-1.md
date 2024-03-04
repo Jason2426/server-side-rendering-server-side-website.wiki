@@ -13,4 +13,6 @@
 
 ## Iteratief werken test
 
-### Fases op iteratieve werkwijze
+### W-1 Fases in chronologische volgorde 
+
+### W-2 Fases in chronologische volgorde 
