@@ -12,7 +12,7 @@
 
 [Team Canvas Bord](https://miro.com/app/board/uXjVNlArbXk=/)
 
-## Ontwerp fase 1 
+## Ontwerp fase 1 🌀 
 
 ### Ideeschetsen / breakdownschetsen one col layout
 
