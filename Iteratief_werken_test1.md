@@ -1,4 +1,4 @@
-> Welkom bij deze testpagina, hier laat ik in chronologische wijze zien welke stappen van de DLC ik heb doorlopen en ook dat ik op een iteratieve werkwijze werk.
+> Welkom bij deze testpagina, hier laat ik in chronologische wijze zien welke stappen van de DLC ik heb doorlopen.
 
 ## Analyseer fase 1 🌀 
 
