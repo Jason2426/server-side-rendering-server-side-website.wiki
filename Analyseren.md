@@ -13,4 +13,4 @@
 
 ## Inrichten ontwikkelomgeving
 
-Fetch JSON test
+Fetch JSON test (https://redpers.nl/wp-json/wp/v2/posts)
