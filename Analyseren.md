@@ -10,3 +10,7 @@
 
 ## Sitemap Red Pers 🗺️ 
 [RED PERS sitemap](https://octopus.do/uc7m3rwu7ws)
+
+## Inrichten ontwikkelomgeving
+
+Fetch JSON test
