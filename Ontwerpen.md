@@ -14,10 +14,6 @@ Summed up :
 
 ***
 
-## Dataflow schets 
-
-***
-
 ## Ideeschetsen & Breakdownschetsen
 
 > Voorpagina schetsen op mobiel
