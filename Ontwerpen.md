@@ -26,7 +26,7 @@ Summed up :
 > Artikel / detailpagina schetsen voor mobiel en tegelijkertijd ook voor desktop. De layout en ook de elementen zullen gecentreerd blijven daarnaast maak ik de elementen groter voor desktop.
 ![IMG_7182](https://github.com/Jason2426/server-side-rendering-server-side-website/assets/143999883/1c6564ea-54ab-45d2-8a88-87ec4d5aefcc)
 
-![IMG_7187](https://github.com/Jason2426/server-side-rendering-server-side-website/assets/143999883/42006c3c-871f-4fe9-8425-e05d4afa76c6)
 > Breakdown met alvast de elementen met juiste benaming in API en dus de objecten. 
+![IMG_7187](https://github.com/Jason2426/server-side-rendering-server-side-website/assets/143999883/42006c3c-871f-4fe9-8425-e05d4afa76c6)
 
 ***
