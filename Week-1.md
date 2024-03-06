@@ -2,6 +2,7 @@
 > Lees hier het einddoel van dit project, de briefing, de debriefing en mijn plan van aanpak.
 
 ## [Ontwerpen 🎨 ](https://github.com/Jason2426/server-side-rendering-server-side-website/wiki/Ontwerpen)
+> Bekijk hier onder andere mijn sitemap, wireflow, ideeschetsen en andere ontwerpen voor dit project.
 
 ## Bouwen ⚒️ 
 
