@@ -23,3 +23,5 @@ Fetch JSON test (https://redpers.nl/wp-json/wp/v2/posts)
 ## API met Wordpress
 
 Voor dit project is er al een website gebouwd met Wordpress en Elementor. Er bestaat al een API voor dus moeten we hier data uit ophalen maar het is wel anders dan een zelfgemaakte API want ze gebruiken plugins vanuit wordpress zoals jetpack en yoast waardoor bepaalde elementen een andere naam hebben en de structuur ook anders is.
+
+In de API staat ook de beschrijving/content van het artikel met nog HTML element tags die we er eigenlijk uit wilde halen maar wat misschien toch niet zo handig is aangezien elk artikel een verschillende structuur en styling heeft. Over de aanpak van dit probleem zal ik nog even moeten nadenken.
