@@ -8,7 +8,8 @@
 
 [Team Canvas Bord](https://miro.com/app/board/uXjVNlArbXk=/)
 
-## Sitemap Red Pers 🗺️ 
+## Sitemap Red Pers 
+Gegenereerde sitemap van Redpers.nl met Octopus.do 
 [RED PERS sitemap](https://octopus.do/uc7m3rwu7ws)
 
 ## Wireflow Red Pers 
