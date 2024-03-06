@@ -11,6 +11,10 @@
 ## Sitemap Red Pers 🗺️ 
 [RED PERS sitemap](https://octopus.do/uc7m3rwu7ws)
 
+## Wireflow Red Pers 
+
+[WireFlow voor Red Pers in Figma](https://www.figma.com/file/wXSbOhgwZ1oXuIp8VtubhL/Wireflow-Red-Pers?type=design&node-id=0-1&mode=design&t=8DaKNsRp37Ay87E7-0)
+
 ## Inrichten ontwikkelomgeving
 
 Fetch JSON test (https://redpers.nl/wp-json/wp/v2/posts)
