@@ -13,7 +13,7 @@
 
 ## Wireflow Red Pers 
 
-Shanna heeft voor de squad van Red Pers een wireflow uitgewerkt in Figma zodat we weten welke info we uit de API moeten halen. Zie de link hieronder.
+Shanna heeft voor de squad van Red Pers een wireflow uitgewerkt in Figma zodat we precies weten welke info we uit de API moeten halen. Zie de link hieronder.
 [WireFlow voor Red Pers in Figma](https://www.figma.com/file/wXSbOhgwZ1oXuIp8VtubhL/Wireflow-Red-Pers?type=design&node-id=0-1&mode=design&t=8DaKNsRp37Ay87E7-0)
 
 ## API met Wordpress
