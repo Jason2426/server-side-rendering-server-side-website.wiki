@@ -7,3 +7,11 @@ Summed up :
 * De schrijvers moeten beter uitgelicht worden
 * User experience verbeteren
 * Grote quotes weghalen vooral op mobiel
+
+## Sitemap schets 
+
+## Dataflow schets 
+
+## Ideeschetsen
+
+## Breakdownschetsen
