@@ -16,10 +16,6 @@
 Shanna heeft voor de squad van Red Pers een wireflow uitgewerkt in Figma zodat we weten welke info we uit de API moeten halen. Zie de link hieronder.
 [WireFlow voor Red Pers in Figma](https://www.figma.com/file/wXSbOhgwZ1oXuIp8VtubhL/Wireflow-Red-Pers?type=design&node-id=0-1&mode=design&t=8DaKNsRp37Ay87E7-0)
 
-## Inrichten ontwikkelomgeving
-
-Fetch JSON test (https://redpers.nl/wp-json/wp/v2/posts)
-
 ## API met Wordpress
 
 Voor dit project is er al een website gebouwd met Wordpress en Elementor. Er bestaat al een API voor dus moeten we hier data uit ophalen maar het is wel anders dan een zelfgemaakte API want ze gebruiken plugins vanuit wordpress zoals jetpack en yoast waardoor bepaalde elementen een andere naam hebben en de structuur ook anders is.
