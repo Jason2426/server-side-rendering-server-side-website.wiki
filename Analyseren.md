@@ -22,4 +22,4 @@ Fetch JSON test (https://redpers.nl/wp-json/wp/v2/posts)
 
 ## WP Api
 
-Voor dit project is er al een website gebouwd met Wordpress en Elementor. Er bestaat al een API en we moeten hier data uit ophalen wat te doen is maar het is wel anders dan een zelfgemaakte API want ze gebruiken plugins vanuit wordpress zoals jetpack en yoast.
+Voor dit project is er al een website gebouwd met Wordpress en Elementor. Er bestaat al een API voor dus moeten we hier data uit ophalen wat te doen is maar het is wel anders dan een zelfgemaakte API want ze gebruiken plugins vanuit wordpress zoals jetpack en yoast waardoor bepaalde elementen een andere naam hebben.
