@@ -9,9 +9,14 @@ Summed up :
 * Grote quotes weghalen vooral op mobiel
 
 ## Sitemap schets 
-![IMG_7186](https://github.com/Jason2426/server-side-rendering-server-side-website/assets/143999883/ecf97679-025e-413e-b050-547f83b97d25)
+
+![IMG_7186](https://github.com/Jason2426/server-side-rendering-server-side-website/assets/143999883/00755d71-a744-4b11-8595-6f41f1cafe9a)
+
+***
 
 ## Dataflow schets 
+
+***
 
 ## Ideeschetsen
 
@@ -24,3 +29,5 @@ Summed up :
 ***
 
 ## Breakdownschetsen
+
+***
