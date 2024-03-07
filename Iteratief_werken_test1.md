@@ -74,27 +74,6 @@ Promise.all([fetchJson(postsUrl)])
 });
 ```
 
-```js 
-const categoriesURL = `${apiUrl}/categories`;
-
-app.get('/categories', function (request, response){
-    // Fetch posts concurrently
-    Promise.all([fetchJson(categoriesURL)])
-    .then(([categoryData]) => {
-        // Render index.ejs and pass the fetched data as 'posts' variables
-        response.render('categories', { categories: categoryData });
-        //Check fetch data
-        console.log(categoryData)
-    })
-    .catch((error) => {
-        // Handle error if fetching data fails
-        console.error('Error fetching data:', error);
-        response.status(500).send('Error fetching data!');
-    });
-});
-
-```
-
 ***
 
 # Bouw fase 1 🌀 
