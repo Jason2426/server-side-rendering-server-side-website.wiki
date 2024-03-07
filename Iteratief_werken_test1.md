@@ -26,6 +26,16 @@ Voor dit project is er al een website gebouwd met Wordpress en Elementor. Er bes
 
 In de API staat ook de beschrijving/content van het artikel met nog HTML element tags die we er eigenlijk uit wilde halen maar wat misschien toch niet zo handig is aangezien elk artikel een verschillende structuur en styling heeft. Over de aanpak van dit probleem zal ik nog even moeten nadenken.
 
+API urls : 
+
+https://redpers.nl/wp-json/wp/v2/
+
+https://redpers.nl/wp-json/wp/v2/posts
+> Bevat alle artikelen en alle objecten per artikel
+
+https://redpers.nl/wp-json/wp/v2/categories
+> Bevat alle categorieeen van de site
+
 ***
 
 # Ontwerp fase 1 🌀 
