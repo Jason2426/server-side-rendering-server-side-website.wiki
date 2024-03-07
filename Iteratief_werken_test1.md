@@ -17,4 +17,6 @@ De briefing : We willen graag dat de website goed te gebruiken is door alle gebr
 
 ### Sitemap schets
 
-# Test fase 1
+# Test fase 1 🌀 
+
+Testen data ophalen
