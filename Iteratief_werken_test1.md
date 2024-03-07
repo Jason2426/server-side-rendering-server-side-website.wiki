@@ -51,7 +51,7 @@ Summed up :
 
 # Test fase 1 🌀 
 
-Testen ophalen data vannuit : https://redpers.nl/wp-json/wp/v2/posts en https://redpers.nl/wp-json/wp/v2/categories
+Voordat ik aan de slag zou gaan met het bouwen en toepassen van styling wilde ik graag eerst even testen of het ophalen van data uit de API werkte. https://redpers.nl/wp-json/wp/v2/posts en https://redpers.nl/wp-json/wp/v2/categories. Dus heb ik geprobeerd de data op te halen en te console.loggen wat gelukt was. Het was dus gelukt om alle posts en categorieeen op een twee aparte paginas te laten zien maar een aantal objecten zoals de ID en de categorie waren erg hoge nummers op de pagina van alle posts. We willen graag dat de posts een string met de catergory naam hebben en niet nummers wat nu het geval is.
 
 ```js
 // Fetch posts from the API
