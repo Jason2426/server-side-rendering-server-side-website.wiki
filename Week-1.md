@@ -4,9 +4,9 @@
 ## [Ontwerpen 🎨 ](https://github.com/Jason2426/server-side-rendering-server-side-website/wiki/Ontwerpen)
 > Bekijk hier onder andere mijn sitemap, wireflow, ideeschetsen en andere ontwerpen voor dit project.
 
+## [Testen 🤖 ]()
 ## Bouwen ⚒️ 
 
-## Testen 🤖 
 
 ## Integreren 🛩️ 
 
