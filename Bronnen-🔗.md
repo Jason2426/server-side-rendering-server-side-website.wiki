@@ -1,1 +1,6 @@
-[JSON path finder](https://jsonpathfinder.com/)
+### [WP Rest API](https://developer.wordpress.org/rest-api/)
+> The WordPress REST API provides an interface for applications to interact with your WordPress site by sending and receiving data as [JSON](https://en.wikipedia.org/wiki/JSON) (JavaScript Object Notation) objects. It is the foundation of the [WordPress Block Editor](https://developer.wordpress.org/block-editor/), and can likewise enable your theme, plugin or custom application to present new, powerful interfaces for managing and publishing your site content.
+
+### [JSON path finder](https://jsonpathfinder.com/)
+> JSON Path Finder · "Enter your JSON in the editor." · "Select an item to view its path." · "Replace 'x' with the name of your variable.".
+
