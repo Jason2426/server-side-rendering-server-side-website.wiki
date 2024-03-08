@@ -9,7 +9,7 @@ Summed up :
 * Grote quotes weghalen vooral op mobiel
 
 ## Sitemap schets 
-> Simpele sitemap schets voor de 3 paginas : Voorpagina, Categorieeen pagina, Pagina met alle artikelen betreft de categorie en de Detailpage of terwijl de artikel lees pagina. 
+> Simpele sitemap schets voor de 3 paginas.
 ![IMG_7186](https://github.com/Jason2426/server-side-rendering-server-side-website/assets/143999883/00755d71-a744-4b11-8595-6f41f1cafe9a)
 
 ***
