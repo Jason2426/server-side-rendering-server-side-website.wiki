@@ -11,6 +11,7 @@ Summed up :
 ## Sitemap schets 
 > Simpele sitemap schets voor de 3 paginas.
 ![IMG_7186](https://github.com/Jason2426/server-side-rendering-server-side-website/assets/143999883/00755d71-a744-4b11-8595-6f41f1cafe9a)
+/ categories: . post/slug
 
 ***
 
