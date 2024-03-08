@@ -1,3 +1,89 @@
-## Iteratief werken test
+Welkom bij deze testpagina, hier laat ik in chronologische wijze zien welke stappen van de DLC ik heb doorlopen in week 1. 🈹 🈯 
 
-### [W-1 Fases op chronologische volgorde](https://github.com/Jason2426/server-side-rendering-server-side-website/wiki/Iteratief_werken_test1)
+# Analyseerfase 1 🌀 
+> Design Challenge : We willen graag dat de website goed te gebruiken is door alle gebruikers. De website werkt nog niet volledig responsive en is ook nog niet getest op toegankelijkheid. Daarnaast moeten er nog een aantal componenten en pagina's afgemaakt worden en er zijn wensen voor nieuwe features, zoals bijvoorbeeld een podcast player en een aantrekkelijkere weergave van foto reportages.
+
+### Debriefing 📧 
+
+[(de)briefing Red Pers.docx](https://github.com/Jason2426/server-side-rendering-server-side-website/files/14480828/de.briefing.Red.Pers.docx)
+
+### TeamCanvas 👥 
+
+[Team Canvas Bord](https://miro.com/app/board/uXjVNlArbXk=/)
+
+## Sitemap Red Pers 
+Gegenereerde sitemap van Redpers.nl met Octopus.do.
+[RED PERS sitemap](https://octopus.do/uc7m3rwu7ws)
+
+## Wireflow Red Pers 🎴 
+
+Shanna heeft voor de squad van Red Pers een wireflow uitgewerkt in Figma zodat we precies weten welke info we uit de API moeten halen. Zie de link hieronder.
+[WireFlow voor Red Pers in Figma](https://www.figma.com/file/wXSbOhgwZ1oXuIp8VtubhL/Wireflow-Red-Pers?type=design&node-id=0-1&mode=design&t=8DaKNsRp37Ay87E7-0)
+
+## API met Wordpress 🤖 ℹ️ 
+
+Voor dit project is er al een website gebouwd met Wordpress en Elementor. Er bestaat al een API voor dus moeten we hier data uit ophalen maar het is wel anders dan een zelfgemaakte API want ze gebruiken plugins vanuit wordpress zoals jetpack en yoast waardoor bepaalde elementen een andere naam hebben en de structuur ook anders is.
+
+In de API staat ook de beschrijving/content van het artikel met nog HTML element tags die we er eigenlijk uit wilde halen maar wat misschien toch niet zo handig is aangezien elk artikel een verschillende structuur en styling heeft. Over de aanpak van dit probleem zal ik nog even moeten nadenken.
+
+API urls : 
+
+https://redpers.nl/wp-json/wp/v2/
+
+https://redpers.nl/wp-json/wp/v2/posts
+> Bevat alle artikelen en alle objecten per artikel
+
+https://redpers.nl/wp-json/wp/v2/categories
+> Bevat alle categorieeen van de site
+
+***
+
+# Ontwerp fase 1 🌀 
+
+## Design veranderingen 🆕 
+
+De visuele hierarchie kan vele malen beter vooral op mobiel, de schrijvers worden niet genoeg uitgelicht en dat moet uiteindelijk meer gebeuren in het redesign, De user experience moet verbeterd worden daaronder valt de toegankelijkheid en eerste impressie voor de gebruiker, Grote quotes mogen weggehaald worden op mobiel. De site is nog niet volledig responsive, ongeveer 80 procent van de gebruikers bezoeken de site op telefoon dus hier moet extra aandacht aan worden besteed.
+
+Summed up : 
+* Een betere visuele hierarchie
+* De schrijvers moeten beter uitgelicht worden
+* User experience verbeteren
+* Grote quotes weghalen vooral op mobiel
+
+## Schetsen 🧑‍🎨 
+
+[Sitemap Schets ✏️ ](https://github.com/Jason2426/server-side-rendering-server-side-website/wiki/Ontwerpen#sitemap-schets)
+
+[Idee / Breakdownschets 📝 📱 ](https://github.com/Jason2426/server-side-rendering-server-side-website/wiki/Ontwerpen#ideeschetsen--breakdownschetsen)
+
+
+***
+
+# Test fase 1 🌀 
+
+Voordat ik aan de slag zou gaan met het bouwen en toepassen van styling wilde ik graag eerst even testen of het ophalen van data uit de API werkte. https://redpers.nl/wp-json/wp/v2/posts en https://redpers.nl/wp-json/wp/v2/categories. Dus heb ik geprobeerd de data op te halen en te console.loggen wat gelukt was. Het was dus gelukt om alle posts en categorieeen op een twee aparte paginas te laten zien maar een aantal objecten zoals de ID en de categorie waren erg hoge nummers op de pagina van alle posts. We willen graag dat de posts een string met de catergory naam hebben en niet nummers wat nu het geval is.
+
+```js
+// Fetch posts from the API
+const postsUrl = `${apiUrl}/posts`;
+
+app.get('/allPosts', function (request, response){
+// Fetch posts concurrently
+Promise.all([fetchJson(postsUrl)])
+.then(([postsData]) => {
+    // Render index.ejs and pass the fetched data as 'posts' variables
+    response.render('allPosts', { posts: postsData });
+    // To check fetched Data
+    console.log(postsData)
+})
+.catch((error) => {
+    // Handle error if fetching data fails
+    console.error('Error fetching data:', error);
+    response.status(500).send('Error fetching data!');
+});
+});
+```
+
+***
+
+# Bouw fase 1 🌀 
