@@ -3,3 +3,8 @@
 
 # [Week 2]()
 > Lees hier welke fases van de DLC ik heb doorlopen in week 2. Bekijk de ... pagina voor de chronologische volgorde en het iteratief werken.
+
+
+***
+
+# 
