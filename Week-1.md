@@ -87,3 +87,51 @@ Promise.all([fetchJson(postsUrl)])
 ***
 
 # Bouw fase 1 🌀 
+
+Na het testen ben ik begonnen met het toevoegen van styling voor de home/voorpagina van de site. Ik ben zoals voorgaande projecten mobile first begonnen voor deze pagina. Allereerst had ik alle HTML en EJS elementen op de juiste volgorde gezet zie ... Daarna heb ik aan de hand van de browser inspector ben ik styling gaan toevoegen en testen totdat het er naar mijn smaak uitzag. 
+
+## HTML / EJS voorpagina
+
+``` html 
+
+<%- include('./partials/head') %>
+
+    <link rel="stylesheet" href="/styles/home.css">
+
+    </head>
+
+    <body>
+
+        <%- include('./partials/navbar') %>
+
+            <!-- Trending and latest articles -->
+
+            <main>
+                <ul>
+                    <% posts.forEach(post=> { %>
+                        <article class="">
+                            <li>
+                                <a href="/post/<%= post.slug %>">
+                                    <div class="img-div">
+                                        <img src="<%= post.jetpack_featured_media_url %>" class="article-img">
+                                    </div>
+                                    <h2 class="article-title">
+                                        <%= post.title.rendered %>
+                                    </h2>
+                                    <section class="article-info">
+                                        <p class="author">
+                                            <%= post.yoast_head_json.author %>
+                                        </p>
+                                        <p class="date">
+                                            <%= post.date_gmt %>
+                                        </p>
+                                    </section>
+                                </a>
+                            </li>
+                        </article>
+                        <% }); %>
+                </ul>
+            </main>
+    <%- include('./partials/foot') %>
+
+```
