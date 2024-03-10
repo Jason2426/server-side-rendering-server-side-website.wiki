@@ -90,7 +90,10 @@ Promise.all([fetchJson(postsUrl)])
 
 Na het testen ben ik begonnen met het toevoegen van styling voor de home/voorpagina van de site. Ik ben zoals voorgaande projecten mobile first begonnen voor deze pagina. Allereerst heb ik alle HTML en EJS elementen op de juiste volgorde gezet zie [HTML/EJS voorpagina](https://github.com/Jason2426/server-side-rendering-server-side-website/wiki/Week-1#html--ejs-voorpagina), ook voor de detailpagina. Daarna ben ik aan de hand van de browser inspector styling gaan toevoegen totdat het er naar mijn wensen uitzag. 
 
+### Analyseer fase 2 🌀 
 Waar ik tijdens dit project op zal letten met het schrijven van HTML/CSS is het zo min mogelijk geven van vaste waardes aan HTML elementen zodat de site responsive blijft en ik hier uiteindelijk zo weinig mogelijk extra CSS hoef toe te voegen. Daarnaast let ik altijd op het inspringen van mijn HTML en het goed organiseren van mijn CSS, bijvoorbeeld aparte stylesheets of het gebruik van #regions zodat het goed leesbaar is ook voor andere. 
+
+Verder wil ik de site ook zo toegankelijk mogelijk maken voor de eindgebruiker dus ik zal later nog verschillende tests gaan uitvoeren zoals de Lighthouse test en bijvoorbeeld of je door de site kan heen tabben. Ik zal ook weer gaan letten op de visuele hiërarchie en de vormgeving van de tekst.
 
 ## HTML / EJS voorpagina
 
