@@ -5,5 +5,5 @@
 > JSON Path Finder · "Enter your JSON in the editor." · "Select an item to view its path." · "Replace 'x' with the name of your variable.".
 
 ### [Retrieve a post by slug](https://wordpress.stackexchange.com/questions/257505/how-do-you-retrieve-a-post-by-slug-name-through-rest-api)
-> How do you retrieve a post by slug name through REST API?](https://wordpress.stackexchange.com/questions/257505/how-do-you-retrieve-a-post-by-slug-name-through-rest-api)
+> How do you retrieve a post by slug name through REST API?
 
