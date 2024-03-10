@@ -112,9 +112,7 @@ Na het testen ben ik begonnen met het toevoegen van styling voor de home/voorpag
                         <article class="">
                             <li>
                                 <a href="/post/<%= post.slug %>">
-                                    <div class="img-div">
                                         <img src="<%= post.jetpack_featured_media_url %>" class="article-img">
-                                    </div>
                                     <h2 class="article-title">
                                         <%= post.title.rendered %>
                                     </h2>
