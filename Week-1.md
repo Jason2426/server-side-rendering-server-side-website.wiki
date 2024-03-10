@@ -88,7 +88,7 @@ Promise.all([fetchJson(postsUrl)])
 
 # Bouw fase 1 🌀 
 
-Na het testen ben ik begonnen met het toevoegen van styling voor de home/voorpagina van de site. Ik ben zoals voorgaande projecten mobile first begonnen voor deze pagina. Allereerst heb ik alle HTML en EJS elementen op de juiste volgorde gezet zie [HTML/EJS voorpagina](https://github.com/Jason2426/server-side-rendering-server-side-website/wiki/Week-1#html--ejs-voorpagina), ook voor de detailpagina. Daarna heb ik aan de hand van de browser inspector ben ik styling gaan toevoegen en testen totdat het er naar mijn smaak uitzag. 
+Na het testen ben ik begonnen met het toevoegen van styling voor de home/voorpagina van de site. Ik ben zoals voorgaande projecten mobile first begonnen voor deze pagina. Allereerst heb ik alle HTML en EJS elementen op de juiste volgorde gezet zie [HTML/EJS voorpagina](https://github.com/Jason2426/server-side-rendering-server-side-website/wiki/Week-1#html--ejs-voorpagina), ook voor de detailpagina. Daarna ben ik aan de hand van de browser inspector styling gaan toevoegen totdat het er naar mijn wensen uitzag. 
 
 ## HTML / EJS voorpagina
 
