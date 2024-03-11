@@ -7,3 +7,8 @@
 ### [Retrieve a post by slug](https://wordpress.stackexchange.com/questions/257505/how-do-you-retrieve-a-post-by-slug-name-through-rest-api)
 > How do you retrieve a post by slug name through REST API?
 
+### [DOM parser](https://www.npmjs.com/package/dom-parser)
+> Fast, tiny, zero-dependency DOM parser based on RegExps
+
+
+
