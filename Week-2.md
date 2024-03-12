@@ -57,5 +57,5 @@ Het responsive maken van de homepage en detailpage (post), ik heb meerdere media
 
 Tijdens het responsive maken van de pagina ben ik aan de hand van de browser inspector gaan bouwen en testen of het er gelijk mooi uitziet, zo niet probeer ik de CSS te veranderen in de inspector en pas als dat er dan goed uitziet pas ik het aan in de desbetreffende stylesheet. Dit is  een veel effectievere manier van bouwen want je hoeft niet de hele tijd je file te saven en te refreshen om het resultaat van een verandering te zien, tijdbesparend dus. 
 
-## Ontwerp fase 2 🌀 
+# Ontwerp fase 2 🌀 
 
