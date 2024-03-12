@@ -8,6 +8,9 @@ Wat ik nog moet doen list :
 
 # Bouw fase 2 🌀 
 
+Begin responsive maken van de homepage, ik heb meerdere media queries moeten toevoegen voor een flexibele layout waar die van 1 column naar uiteindelijk meerdere columns veranderd. Zie hieronder de gebruikte CSS voor een iets groter scherm als mobiel.
+
+### Test fase 2 🌀 
 ``` css 
 
 @media (min-width: 31.25em) {
