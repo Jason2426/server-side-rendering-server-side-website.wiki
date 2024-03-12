@@ -112,10 +112,8 @@ Verder wil ik de site ook zo toegankelijk mogelijk maken voor de eindgebruiker d
             <!-- Trending and latest articles -->
 
             <main>
-                <ul>
                     <% posts.forEach(post=> { %>
                         <article class="">
-                            <li>
                                 <a href="/post/<%= post.slug %>">
                                         <img src="<%= post.jetpack_featured_media_url %>" class="article-img">
                                     <h2 class="article-title">
@@ -130,10 +128,8 @@ Verder wil ik de site ook zo toegankelijk mogelijk maken voor de eindgebruiker d
                                         </p>
                                     </section>
                                 </a>
-                            </li>
                         </article>
                         <% }); %>
-                </ul>
             </main>
     <%- include('./partials/foot') %>
 
