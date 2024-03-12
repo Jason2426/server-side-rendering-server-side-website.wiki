@@ -59,3 +59,5 @@ Tijdens het responsive maken van de pagina ben ik aan de hand van de browser ins
 
 # Ontwerp fase 2 🌀 
 
+# Integreren fase 1 🌀 
+
