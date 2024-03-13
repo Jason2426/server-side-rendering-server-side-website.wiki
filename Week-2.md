@@ -77,9 +77,9 @@ https://github.com/Jason2426/server-side-rendering-server-side-website/wiki/Test
 
 Sprintreview 13-03 - 16:00
 
-Allereerst liet iedereen zijn gemaakte werk zien, vele van ons hadden zich meer gefocust op het ophalen van data en minder op de styling/design wat de opdrachtgevers niet erg vonden. 
+Allereerst liet iedereen zijn gemaakte werk zien, vele van ons hadden zich meer gefocust op het ophalen van data en het indelen van de layout , wat minder op de styling/design wat de opdrachtgevers niet erg vonden. 
 
-Ik vertelde over mijn werk dat ik bijna geen veranderingen in het design heb gedaan maar wel de basis pagina's (voorpagina en detailpagina) redelijk af had. Daarna vertelde ik dat de basis er dus al stond en ik hier makkelijk op verder zou kunnen werken in de aankomende sprints, door bijvoorbeeld meer aandacht en tijd besteden. Mijn site was redelijk responsive op een paar puntjes na niet, verder was de navigation bar niet helemaal af want ik heb meer tijd besteed aan de layout van de artikelen en de responsiveness. 
+Ik vertelde over mijn werk dat ik bijna geen veranderingen in het design had gedaan maar wel de basis pagina's (voorpagina en detailpagina) redelijk af had, hier zou ik makkelijk verder op kunnen bouwen met nieuwe design ideeen de aankomende sprints. Mijn site was redelijk responsive op een paar puntjes na niet, verder was de navigation bar niet helemaal af want ik had meer tijd besteed aan de layout van de artikelen en de responsiveness van de website. 
 
 Anna gaf ons als tip voor het responsive maken van de site dat [CSS Clamps](https://developer.mozilla.org/en-US/docs/Web/CSS/clamp) een goede manier is en dit ook goed combineerbaar is met het gebruik van media queries. 
 
