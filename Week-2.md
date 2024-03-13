@@ -73,12 +73,15 @@ Testresultaten, Lighthouse van de homepagina en detailpagina voor deskstop en mo
 
 https://github.com/Jason2426/server-side-rendering-server-side-website/wiki/Testresultaten#lighthouse-test-resultaat-1-
 
-# Sprintreview met opdrachtgever
+# Sprintreview met de opdrachtgever
 
-Iedereen werk laten zien 
+Sprintreview 13-03 - 16:00
 
-https://developer.mozilla.org/en-US/docs/Web/CSS/clamp gebruiken voor responsiveness ??
+Allereerst liet iedereen zijn gemaakte werk zien, vele van ons hadden zich meer gefocust op het ophalen van data en minder op de styling/design wat de opdrachtgevers niet erg vonden. 
 
+Anna gaf ons als tip voor het responsive maken van de site dat [CSS Clamps](https://developer.mozilla.org/en-US/docs/Web/CSS/clamp) een goede manier is en dit ook combineerbaar is met het gebruik van media queries. 
+
+Eventueel voor de aankomende post opdracht : https://redpers.substack.com/ < nieuwsbrief.
 
 
 
