@@ -79,9 +79,12 @@ Sprintreview 13-03 - 16:00
 
 Allereerst liet iedereen zijn gemaakte werk zien, vele van ons hadden zich meer gefocust op het ophalen van data en minder op de styling/design wat de opdrachtgevers niet erg vonden. 
 
-Anna gaf ons als tip voor het responsive maken van de site dat [CSS Clamps](https://developer.mozilla.org/en-US/docs/Web/CSS/clamp) een goede manier is en dit ook combineerbaar is met het gebruik van media queries. 
+Ik vertelde over mijn werk dat ik bijna geen veranderingen in het design heb gedaan maar wel de basis pagina's (voorpagina en detailpagina) redelijk af had. Daarna vertelde ik dat de basis er dus al stond en ik hier makkelijk op verder zou kunnen werken in de aankomende sprints, door bijvoorbeeld meer aandacht en tijd besteden. Mijn site was redelijk responsive op een paar puntjes na niet, verder was de navigation bar niet helemaal af want ik heb meer tijd besteed aan de layout van de artikelen en de responsiveness. 
+
+Anna gaf ons als tip voor het responsive maken van de site dat [CSS Clamps](https://developer.mozilla.org/en-US/docs/Web/CSS/clamp) een goede manier is en dit ook goed combineerbaar is met het gebruik van media queries. 
 
 Eventueel voor de aankomende post opdracht : https://redpers.substack.com/ < nieuwsbrief.
 
+Verder waren Anna en Lois positief over al ons werk en vertelde ze dat als het teveel werk zou zijn we dat hen kunnen laten weten.
 
 
