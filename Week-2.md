@@ -65,7 +65,7 @@ Na het responsive maken van de homepagina ben ik de detailpage gaan stylen en re
 ### Test fase 3 🌀 
 Na het stylen heb ik een Lighthouse test gedaan voor de homepage en de detailpage zie op de paginas hieronder de resultaten 
 
-# Integreren fase 1 🌀 
+# Integreer fase 1 🌀 
 
 Live Link : https://embarrassed-lime-coral.cyclic.app/
 
