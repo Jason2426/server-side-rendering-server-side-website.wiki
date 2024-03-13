@@ -71,4 +71,6 @@ https://embarrassed-lime-coral.cyclic.app/
 Testresultaten, Lighthouse van de homepagina en detailpagina 
 https://github.com/Jason2426/server-side-rendering-server-side-website/wiki/Testresultaten#lighthouse-test-resultaat-1-
 
+# Sprintreview 
+
 
