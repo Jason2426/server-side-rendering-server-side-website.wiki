@@ -68,6 +68,7 @@ Na het stylen heb ik een Lighthouse test gedaan voor de homepage en de detailpag
 # Integreren fase 1 🌀 
 https://embarrassed-lime-coral.cyclic.app/
 
+Testresultaten, Lighthouse van de homepagina en detailpagina 
 https://github.com/Jason2426/server-side-rendering-server-side-website/wiki/Testresultaten#lighthouse-test-resultaat-1-
 
 
