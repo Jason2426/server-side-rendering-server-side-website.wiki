@@ -67,5 +67,6 @@ Nadat ik de styling af had heb ik even snel een Lighthouse test gedaan voor de h
 -Light house test 
 
 # Integreren fase 1 🌀 
-Site Liv 
+https://embarrassed-lime-coral.cyclic.app/
+
 
