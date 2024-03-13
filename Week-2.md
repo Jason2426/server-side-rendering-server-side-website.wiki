@@ -66,16 +66,18 @@ Na het responsive maken van de homepagina ben ik de detailpage gaan stylen en re
 Na het stylen heb ik een Lighthouse test gedaan voor de homepage en de detailpage zie op de paginas hieronder de resultaten 
 
 # Integreren fase 1 🌀 
-https://embarrassed-lime-coral.cyclic.app/
 
-Testresultaten, Lighthouse van de homepagina en detailpagina 
+Live Link : https://embarrassed-lime-coral.cyclic.app/
+
+Testresultaten, Lighthouse van de homepagina en detailpagina voor deskstop en mobiel.
+
 https://github.com/Jason2426/server-side-rendering-server-side-website/wiki/Testresultaten#lighthouse-test-resultaat-1-
 
 # Sprintreview met opdrachtgever
 
 Iedereen werk laten zien 
 
-https://developer.mozilla.org/en-US/docs/Web/CSS/clamp gebruiken voor responsiveness
+https://developer.mozilla.org/en-US/docs/Web/CSS/clamp gebruiken voor responsiveness ??
 
 
 
