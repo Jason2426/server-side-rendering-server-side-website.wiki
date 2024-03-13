@@ -75,7 +75,7 @@ https://github.com/Jason2426/server-side-rendering-server-side-website/wiki/Test
 
 # Sprintreview met de opdrachtgever 🍵 
 
-Sprintreview 13-03 - 16:00
+Sprintreview 13-03 / 16:00
 
 Allereerst liet iedereen zijn gemaakte werk zien, vele van ons hadden zich meer gefocust op het ophalen van data en het indelen van de layout , wat minder op de styling/design wat de opdrachtgevers niet erg vonden. 
 
