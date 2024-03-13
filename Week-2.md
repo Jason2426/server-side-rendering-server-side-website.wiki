@@ -73,7 +73,7 @@ Testresultaten, Lighthouse van de homepagina en detailpagina voor deskstop en mo
 
 https://github.com/Jason2426/server-side-rendering-server-side-website/wiki/Testresultaten#lighthouse-test-resultaat-1-
 
-# Sprintreview met de opdrachtgever
+# Sprintreview met de opdrachtgever 🍵 
 
 Sprintreview 13-03 - 16:00
 
@@ -83,7 +83,7 @@ Ik vertelde over mijn werk dat ik bijna geen veranderingen in het design had ged
 
 Anna gaf ons als tip voor het responsive maken van de site dat [CSS Clamps](https://developer.mozilla.org/en-US/docs/Web/CSS/clamp) een goede manier is en dit ook goed combineerbaar is met het gebruik van media queries. 
 
-Eventueel voor de aankomende post opdracht : https://redpers.substack.com/ < nieuwsbrief.
+Eventueel voor de aankomende POST opdracht : https://redpers.substack.com/ < nieuwsbrief.
 
 Verder waren Anna en Lois positief over al ons werk en vertelde ze dat als het teveel werk zou zijn we dat hen kunnen laten weten.
 
