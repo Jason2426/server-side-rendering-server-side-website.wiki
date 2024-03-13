@@ -73,6 +73,10 @@ https://github.com/Jason2426/server-side-rendering-server-side-website/wiki/Test
 
 # Sprintreview met opdrachtgever
 
-Iedereen werk laten zien
+Iedereen werk laten zien 
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/clamp gebruiken voor responsiveness
+
+
 
 
