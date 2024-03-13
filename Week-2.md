@@ -63,8 +63,7 @@ Na het responsive maken van de homepagina ben ik de detailpage gaan stylen en re
 <img width="1624" alt="Screenshot 2024-03-13 at 10 22 49" src="https://github.com/Jason2426/server-side-rendering-server-side-website/assets/143999883/5ddda73f-2d9e-4369-8ee2-9c4b5629f545">
 
 ### Test fase 3 🌀 
-Nadat ik de styling af had heb ik even snel een Lighthouse test gedaan voor de homepage en de detailpage
--Light house test 
+Na het stylen heb ik een Lighthouse test gedaan voor de homepage en de detailpage zie op de paginas hieronder de resultaten 
 
 # Integreren fase 1 🌀 
 https://embarrassed-lime-coral.cyclic.app/
