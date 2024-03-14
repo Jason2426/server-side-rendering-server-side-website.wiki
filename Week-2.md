@@ -70,6 +70,7 @@ Testresultaten, Lighthouse van de homepagina en detailpagina voor deskstop en mo
 https://github.com/Jason2426/server-side-rendering-server-side-website/wiki/Testresultaten#lighthouse-test-resultaat-1-
 
 # Integreer fase 1 🌀 
+> Site live gezet met : [Cyclic](https://www.cyclic.sh/)
 
 Live Link : https://embarrassed-lime-coral.cyclic.app/
 
