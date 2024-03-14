@@ -87,7 +87,7 @@ Eventueel voor de aankomende POST opdracht : https://redpers.substack.com/ < nie
 
 Verder waren Anna en Lois positief over al ons werk en vertelde ze dat als het teveel werk zou zijn we dat hen kunnen laten weten.
 
-# Reflectie project
+# Reflectie project 🪞 
 
 Over het algemeen ben ik tevreden met wat ik heb opgeleverd voor deze sprint, ik heb data uit een wordpress API kunnen halen wat iets volledigs nieuws was en ik heb een van de belangrijkste problemen van de opdrachtgevers geprobeerd op te pakken, namelijk dat de site nog niet goed functioneerde op mobiel. Daarnaast heb ik verschillende routes gemaakt aan de hand van WP JSON, wat best leerzaam was. 
 
