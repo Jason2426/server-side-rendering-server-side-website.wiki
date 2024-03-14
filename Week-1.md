@@ -3,6 +3,9 @@ Welkom bij deze testpagina, hier laat ik in chronologische wijze zien welke stap
 # Analyseerfase 1 🌀 
 > Design Challenge : We willen graag dat de website goed te gebruiken is door alle gebruikers. De website werkt nog niet volledig responsive en is ook nog niet getest op toegankelijkheid. Daarnaast moeten er nog een aantal componenten en pagina's afgemaakt worden en er zijn wensen voor nieuwe features, zoals bijvoorbeeld een podcast player en een aantrekkelijkere weergave van foto reportages.
 
+
+Tijdens briefing met de opdrachtgevers hebben we als team vragen gesteld om de debriefing te schrijven, bijvoorbeeld wat RedPers eigenlijk inhield en wat ze graag wilden bereiken met de website. Daarnaast vroegen we ze ook wat voor aanpassingen ze graag in het design nieuwe design wilden hebben en of ze eventueel al ideeen hadden voor het design.
+
 ### Debriefing 📧 
 
 [(de)briefing Red Pers.docx](https://github.com/Jason2426/server-side-rendering-server-side-website/files/14480828/de.briefing.Red.Pers.docx)
