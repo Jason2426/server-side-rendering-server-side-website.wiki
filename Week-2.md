@@ -77,11 +77,10 @@ Live Link : https://embarrassed-lime-coral.cyclic.app/
 
 Sprintreview 13-03 / 16:00
 
-Allereerst liet iedereen zijn gemaakte werk zien, vele van ons hadden zich meer gefocust op het ophalen van data en het indelen van de layout , wat minder op de styling/design wat de opdrachtgevers niet erg vonden. 
+Iedereen presenteerde zijn gemaakte werk tijdens de sprintreview. 
 
-Ik vertelde over mijn werk dat ik bijna geen veranderingen in het design had gedaan maar wel de basis pagina's (voorpagina en detailpagina) redelijk af had, hier zou ik makkelijk verder op kunnen bouwen met nieuwe design ideeen de aankomende sprints. Mijn site was redelijk responsive op een paar puntjes na niet, verder was de navigation bar niet helemaal af want ik had meer tijd besteed aan de layout van de artikelen en de responsiveness van de website. 
-
-Anna gaf ons als tip voor het responsive maken van de site dat [CSS Clamps](https://developer.mozilla.org/en-US/docs/Web/CSS/clamp) een goede manier is en dit ook goed combineerbaar is met het gebruik van media queries. 
+Ik vertelde over mijn werk dat ik bijna geen nieuwe veranderingen in het design had gedaan maar wel de basis pagina's (voorpagina en detailpagina) volledig responsive had gemaakt met een paar eigen twists en tweaks in het design. Na het laten zien van mijn werk vroeg Anna hoe ik de site responsive had gemaakt en liet ik mijn CSS zien. Ze vertelde dat dit een goede manier was maar als tip gaf ze om te werken met  
+[CSS Clamps](https://developer.mozilla.org/en-US/docs/Web/CSS/clamp) of dit eventueel te combineren met @media queries
 
 Eventueel voor de aankomende POST opdracht : https://redpers.substack.com/ < nieuwsbrief.
 
