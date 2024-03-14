@@ -89,7 +89,7 @@ Verder waren Anna en Lois positief over al ons werk en vertelde ze dat als het t
 
 # Reflectie project 🪞 
 
-Over het algemeen ben ik tevreden met wat ik heb opgeleverd voor deze sprint, ik heb data uit een wordpress API kunnen halen wat iets volledigs nieuws was en ik heb een van de belangrijkste problemen van de opdrachtgevers geprobeerd op te pakken, namelijk dat de site nog niet goed functioneerde op mobiel. Daarnaast heb ik verschillende routes gemaakt aan de hand van WP JSON, wat best leerzaam was. 
+Over het algemeen ben ik tevreden met wat ik heb opgeleverd voor deze sprint, ik heb data uit een wordpress API kunnen halen wat iets volledigs nieuws was en ik heb een van de belangrijkste problemen van de opdrachtgevers geprobeerd op te pakken, namelijk dat de site nog niet goed functioneerde op mobiel. Daarnaast heb ik verschillende routes gemaakt aan de hand van WP JSON, wat erg leerzaam was. 
 
 Ik had graag meer tijd willen besteden aan het ontwerpen en aanpassingen willen doen in het design (Figma) maar daar ben ik helaas nog niet aan toegekomen, op dit moment heb ik nu al een redelijke basis staan dus hier zou ik goed op verder kunnen bouwen in de aankomende sprints. 
 
