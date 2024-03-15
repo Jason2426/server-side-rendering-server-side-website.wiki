@@ -93,7 +93,9 @@ Over het algemeen ben ik tevreden met wat ik heb opgeleverd voor deze sprint, ik
 
 Ik had graag meer tijd willen besteden aan het ontwerpen en aanpassingen willen doen in het design (Figma) maar daar ben ik helaas nog niet aan toegekomen, op dit moment heb ik nu al een redelijke basis staan dus hier zou ik goed op verder kunnen bouwen in de aankomende sprints. 
 
-Samengevat : 
-**Wat ging er goed?** De knelpunten en problemen van de opdrachtgever analyseren en daarvoor een bijpassende oplossing voor bedenken en realiseren. 
+### Samengevat : 
+
+**Wat ging er goed?** 
+De knelpunten en problemen van de opdrachtgever analyseren en daarvoor een bijpassende oplossing voor bedenken en realiseren. 
 
 **Wat kon er beter?** Ik had graag meer ideeen en aanpassingen willen doen in het ontwerp maar daar ben ik helaas niet aan toegekomen omdat ik me wilde focussen op het grootste probleem, de functionaliteit van de site op mobiel. Ik heb nu een goede basis staan dus ik zou de aankomende sprints meer tijd kunnen besteden aan aanpassingen maken in het design. 
