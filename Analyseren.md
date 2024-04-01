@@ -5,7 +5,7 @@
 [(de)briefing Red Pers.docx](https://github.com/Jason2426/server-side-rendering-server-side-website/files/14480828/de.briefing.Red.Pers.docx)
 
 ## TeamCanvas
-
+Aan het begin van deze sprint hebben Christopher, Jesse en ik (zelfde squad en project RedPers) het TeamCanvas bord ingevuld om diversiteit te identificeren en elkaars benodigdheden. Het project is individueel maar we hebben afgesproken om elkaar ten alle tijden te helpen en eventueel om wat moeilijke code samen te maken dus ernaar kijken en er een oplossing voor vinden. Dit werd gelukkig altijd duidelijk gecommuniceerd en zonder er bij na te denken respectvol. 
 [Team Canvas Bord](https://miro.com/app/board/uXjVNlArbXk=/)
 
 ## Sitemap Red Pers 
